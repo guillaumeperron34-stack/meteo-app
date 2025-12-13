@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Meteo Logic</title>
+  </head>
+  <body>
+    <div class="app">
+      <header class="app-header">
+        <h1 class="app-title">Meteo Logic</h1>
+        <p class="app-subtitle">Prévisions météo en temps réel</p>
+      </header>
+
+      <main>
+        <section class="search">
+          <form action="*" class="search-form">
+            <label for="search-city">Ville</label>
+            <input
+              type="text"
+              class="search-input"
+              placeholder="Entrez la ville"
+              name="city"
+              id="search-city"
+            />
+            <button class="search-button" type="submit">Rechercher</button>
+          </form>
+        </section>
+
+        <section class="weather">
+          <p class="weather-location">Paris, FR</p>
+          <p class="weather-temp">18°</p>
+          <div class="weather-icon">--</div>
+          <p class="weather-description">Ciel dégagé</p>
+        </section>
+
+        <section class="details">
+          <div class="detail-item">
+            <span class="detail-label">Ressenti</span>
+            <span class="detail-value">20°</span>
+          </div>
+          <div class="detail-item">
+            <span class="detail-label">Humidité</span>
+            <span class="detail-value">60%</span>
+          </div>
+          <div class="detail-item">
+            <span class="detail-label">Vent</span>
+            <span class="detail-value">12 km/h</span>
+          </div>
+        </section>
+
+        <p class="message" aria-live="polite" role="status"></p>
+      </main>
+
+      <footer class="app-footer">
+        <p>© 2025 — Meteo Logic</p>
+      </footer>
+    </div>
+    <script src="./assets/JS/app.js"></script>
+  </body>
+</html>
