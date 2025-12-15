@@ -1,0 +1,24 @@
+@use "../base/variables" as *;
+
+.feedback {
+    margin-top: $space-md;
+    display: flex;
+    flex-direction: column;
+    min-height: 44px;
+}
+
+.message {
+    font-size: $font-size-md;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+}
+
+.message:not(:empty) {
+    opacity: 1;
+}
+
+.loader {
+    display: none;
+    width: 20px;
+    height: 20px;
+}

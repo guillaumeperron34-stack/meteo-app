@@ -1,0 +1,23 @@
+@use "../base/variables" as *;
+
+.search {
+    display: flex;
+    flex-direction: column;
+    gap: $space-sm;
+}
+
+.search-form {
+    display: flex;
+    align-items: center;
+    gap: $space-md;
+}
+
+.search-input {
+    flex: 1;
+    min-width: 0;
+}
+
+.search-button {
+    flex-shrink: 0;
+}
+

@@ -1,0 +1,9 @@
+@use "../base/variables" as *;
+
+.app-header {
+    padding: $space-lg 0;
+    margin-bottom: $space-md;
+    display: flex;
+    flex-direction: column;
+    gap: $space-sm;
+}

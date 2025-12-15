@@ -1,0 +1,32 @@
+@use "../base/variables" as *;
+
+.app {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: $space-lg;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    gap: $space-lg;
+}
+
+//breakpoint
+
+@media (min-width: 768px) {
+  .app {
+    padding: $space-xl;
+  }
+
+  main {
+    gap: $space-xl;
+  }
+
+  .details {
+    justify-content: space-between;
+  }
+}

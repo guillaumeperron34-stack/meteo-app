@@ -1,0 +1,9 @@
+@use "../base/variables" as *;
+
+.app-footer {
+    padding: $space-lg;
+    margin-top: $space-md;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

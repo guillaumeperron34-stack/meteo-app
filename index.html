@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Meteo Logic</title>
+    <link rel="stylesheet" href="./assets/css/main.css" />
   </head>
   <body>
     <div class="app">
@@ -29,8 +30,10 @@
 
         <section class="weather">
           <p class="weather-location">Paris, FR</p>
-          <p class="weather-temp">18°</p>
-          <div class="weather-icon">--</div>
+          <div class="weather-main">
+            <p class="weather-temp">18°</p>
+            <img src="" alt="icone météo" class="weather-icon" />
+          </div>
           <p class="weather-description">Ciel dégagé</p>
         </section>
 
@@ -49,7 +52,10 @@
           </div>
         </section>
 
-        <p class="message" aria-live="polite" role="status"></p>
+        <div class="feedback">
+          <p class="message" aria-live="polite" role="status"></p>
+          <div class="loader"></div>
+        </div>
       </main>
 
       <footer class="app-footer">

@@ -1,0 +1,37 @@
+@use "../base/variables" as *;
+
+.weather {
+    background-color: $color-bg-card;
+    border: 1px solid $color-border;
+    border-radius: $radius-md;
+    padding: $space-md;
+    box-shadow: $shadow-soft;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.weather:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 1px 4px rgba(59, 72, 102, 0.671);
+}
+
+.weather-main {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 280px;
+    width: 100%;
+}
+
+.weather-icon {
+    width: 65px;
+    height: 65px;
+    display: none;
+}
+
+.weather-temp {
+    font-size: $font-size-xxl;
+}
+
+.weather-location {
+    font-weight: $font-weight-semibold;
+}

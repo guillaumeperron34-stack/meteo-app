@@ -1,0 +1,19 @@
+@use "../base/variables" as *;
+
+.details {
+    display: flex;
+    gap: $space-lg;
+    flex-wrap: wrap;
+}
+
+.detail-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: $space-sm;
+    flex: 1;
+}
+
+.detail-label {
+    color: $color-text-muted;
+}
